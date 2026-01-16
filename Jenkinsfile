@@ -19,7 +19,6 @@ pipeline{
 
     stages{
 
-
         //SCM checkout
         stage("SCM checkout"){
             steps{
